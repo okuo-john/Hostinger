@@ -1,0 +1,112 @@
+.footer{
+    background: #F8F9FA;
+    padding: 20px 50px;
+}
+
+.first-footer-section{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.lists{
+    margin: 25px;
+}
+
+.lists h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.lists ul{
+    list-style: none;
+    padding: 10px 0;
+}
+
+.lists ul li{
+    color: #4e4b4b;
+    padding: 3px 0;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.lists ul li:hover{
+    color: #41288c;
+}
+
+.footer-second-section{
+    padding: 10px 50px;
+}
+
+
+.first-line{
+    display: flex;
+    justify-content: space-between;
+}
+.social-icon{
+    gap: 20px;
+}
+
+.social-icon span{
+    padding: 0 5px;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.social-icon span:hover{
+    opacity: 0.6;
+}
+
+.hostinger-logo img{
+    width: 170px;
+}
+
+.second-line{
+    display: flex;
+    justify-content: space-between;
+}
+
+.payment{
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+}
+.payment img{
+    width: 60px;
+    border: #d3d7db solid 1px;
+    margin-right:10px ;
+    object-fit: cover;
+}
+.payment .visa{
+    height: 35px;
+}
+.payment a{
+    color: #673DE6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.right{
+    display: flex;
+    gap: 10px;
+}
+.right a{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.right a:hover{
+    color: #41288c;
+}
+
+.third-line{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.third-line p{
+    font-size: 14px;
+}

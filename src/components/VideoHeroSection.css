@@ -1,0 +1,57 @@
+.hero-section{
+   background: #101011;
+   padding: 10px 20px;
+}
+.hero{
+    position: relative;
+}
+.hero video{
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero-content{
+    color: #fff;
+    text-align: left;
+    position: absolute;
+    top: 20%;
+    left: 90px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-content h2{
+    padding: 20px 0;
+    font-size: 50px;
+    font-weight: 500;
+
+}
+.hero-content p{
+    padding: 20px 0;
+    font-size: 16px;
+    font-weight: 500;
+    
+}
+.hero-content button{
+    padding: 15px 16px;
+    width: 150px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.hero-content span{
+    display: flex;
+    align-items: center;
+}
+.hero-content span .shield-icon{
+    width: 40px;
+    text-align: center;
+}
+.hero-content span h5{
+    font-size: 14px;
+    font-weight: 400;
+}
